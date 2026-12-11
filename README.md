@@ -41,8 +41,8 @@ You don't need to be an expert to join in.
 ## Links
 
 - [Build Night registration](https://docs.google.com/forms/d/e/1FAIpQLSfsZgKXYe7EuTGgImLvxDn-EdjLiF8DV-9NoEgAzx6g3Gitmg/viewform)
-- **TES on LinkedIn:** [TES (The Enigma Society)](https://www.linkedin.com/company/tes-the-enigma-society/)
-- **TES on Instagram:** [@tes_iiitm](https://www.instagram.com/tes_iiitm/)
+- **TES on LinkedIn:** [https://www.linkedin.com/company/tes-the-enigma-society/](https://www.linkedin.com/company/tes-the-enigma-society/)
+- **TES on Instagram:** [https://www.instagram.com/tes_iiitm/](https://www.instagram.com/tes_iiitm/)
 
 ---
 
