@@ -1,7 +1,7 @@
 # TES
 
-![TES student community](https://img.shields.io/badge/TES-student%20community-009688)
-![Contributors welcome](https://img.shields.io/badge/contributors-welcome-1f6feb)
+[![TES student community](https://img.shields.io/badge/TES-student%20community-009688)](https://www.instagram.com/tes_iiitm/)
+[![Contributors welcome](https://img.shields.io/badge/contributors-welcome-1f6feb)](#how-to-contribute)
 
 **Learn together. Build together. Share what you make.**
 
