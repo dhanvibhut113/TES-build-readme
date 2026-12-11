@@ -41,8 +41,8 @@ You don't need to be an expert to join in.
 ## Links
 
 - [Build Night registration](https://docs.google.com/forms/d/e/1FAIpQLSfsZgKXYe7EuTGgImLvxDn-EdjLiF8DV-9NoEgAzx6g3Gitmg/viewform)
-- **TES GitHub:** add the society's organisation or repository URL.
-- **Contact TES:** add the society's official email or social link.
+- **TES on LinkedIn:** [TES (The Enigma Society)](https://www.linkedin.com/company/tes-the-enigma-society/)
+- **TES on Instagram:** add the society's official Instagram link.
 
 ---
 
