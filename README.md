@@ -1,6 +1,6 @@
 # TES
 
-[![TES student community](https://img.shields.io/badge/TES-student%20community-009688)](https://www.instagram.com/tes_iiitm/)
+[![TES student community](https://img.shields.io/badge/TES-student%20community-009688)](https://github.com/dhanvibhut113/TES-build-readme/discussions)
 [![Contributors welcome](https://img.shields.io/badge/contributors-welcome-1f6feb)](#how-to-contribute)
 
 **Learn together. Build together. Share what you make.**
@@ -41,6 +41,7 @@ You don't need to be an expert to join in.
 ## Links
 
 - [Build Night registration](https://docs.google.com/forms/d/e/1FAIpQLSfsZgKXYe7EuTGgImLvxDn-EdjLiF8DV-9NoEgAzx6g3Gitmg/viewform)
+- [Student discussions](https://github.com/dhanvibhut113/TES-build-readme/discussions) — ask questions, share ideas, and talk with the community.
 - **TES on LinkedIn:** [https://www.linkedin.com/company/tes-the-enigma-society/](https://www.linkedin.com/company/tes-the-enigma-society/)
 - **TES on Instagram:** [https://www.instagram.com/tes_iiitm/](https://www.instagram.com/tes_iiitm/)
 
